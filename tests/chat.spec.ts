@@ -5,7 +5,7 @@ test.beforeEach(async({page})=>{
 test('disconnected product guide',async({page},info)=>{
  await page.goto('/');
  await expect(page.getByRole('heading',{name:'Product assistant'})).toBeVisible();
- await expect(page.getByText(/install|connect|sign in/i).first()).toBeVisible();
+ await expect(page.getByText(/sign in with openrouter/i).first()).toBeVisible();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  await page.screenshot({path:'evidence/'+info.project.name+'-disconnected.png',fullPage:true});
 });

@@ -92,3 +92,5 @@ Configure the intended HTTPS origin, regenerate the server card, review the serv
 ## AI assistance and license
 
 OpenAI Codex helped inspect the public sources, implement the example and fixtures, execute checks and prepare the documentation. The example is available under the [Apache License 2.0](LICENSE). Dependencies retain their respective licenses.
+
+The FellAkte wordmark and dog image in `public/brand` are FellAkte brand assets and are excluded from the example's Apache-2.0 license. The bundled Fredoka font is distributed under its accompanying SIL Open Font License.

@@ -1,9 +1,39 @@
+import Image from 'next/image';
 import Chat from './chat';
-export default function Page(){
-  return <main className="mx-auto max-w-5xl px-5 py-8 md:px-12"><header>FellAkte <span>/ Product guide</span></header>
-    <div className="grid gap-8 pt-10 md:grid-cols-[1fr_1.4fr] md:pt-20">
-      <section><h1>Your guide to FellAkte.</h1><p>Explore features, compare plans and find help for the dog and cat health record app.</p>
-      <nav aria-label="Public documentation">{[['Features','features'],['Plans and pricing','pricing'],['Help and downloads','#faq']].map(([label,path])=><a key={path} href={'https://fellakte.de/en'+(path.startsWith('#')?'':'/')+path}>{label} ↗</a>)}</nav></section>
-      <section aria-label="Product assistant"><Chat/><p className="privacy">Ask about the product only. Your connected AI provider may process your conversation and tool results. Keep personal and pet health details out of the chat.</p></section>
-    </div></main>;
+
+const docs = [
+  ['Features', 'https://fellakte.de/en/features'],
+  ['Plans and pricing', 'https://fellakte.de/en/pricing'],
+  ['Help and downloads', 'https://fellakte.de/en#faq'],
+];
+
+export default function Page() {
+  return (
+    <>
+      <header className="masthead">
+        <div className="brand-row">
+          <a href="https://fellakte.de/en">
+            <Image src="/brand/logo.png" width={145} height={29} alt="FellAkte" unoptimized priority />
+          </a>
+          <span>Product guide</span>
+        </div>
+      </header>
+      <main className="guide">
+        <section className="intro" aria-labelledby="guide-title">
+          <div className="intro-copy">
+            <h1 id="guide-title">Ask about FellAkte<span>.</span></h1>
+            <p>Explore the health record for dogs and cats. Ask about features, plans and getting started.</p>
+          </div>
+          <Image className="guide-dog" src="/brand/herodog.webp" width={640} height={1080} alt="" unoptimized priority />
+        </section>
+        <nav className="docs" aria-label="Public documentation">
+          {docs.map(([label, url]) => <a href={url} key={url}>{label} <span aria-hidden="true">↗</span></a>)}
+        </nav>
+        <section className="assistant" aria-label="Product assistant">
+          <Chat />
+          <p className="privacy">Your connected AI provider may process questions and tool results. Ask about the product and leave out personal or pet health details.</p>
+        </section>
+      </main>
+    </>
+  );
 }
