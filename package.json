@@ -1,0 +1,40 @@
+{
+  "name": "fellakte-aiconnect-example",
+  "version": "1.0.0",
+  "description": "A local FellAkte product guide using TensorPass AI Connect and read-only MCP tools.",
+  "scripts": {
+    "test": "node --test tests/server.test.ts",
+    "dev": "next dev -H 127.0.0.1 -p 3180",
+    "start": "next start -H 127.0.0.1 -p 3180",
+    "build": "next build",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "e2e": "playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tensorpass/aiconnect": "^0.1.26",
+    "@tensorpass/aiconnect-react": "^0.1.26",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
+    "next": "https://registry.npmjs.org/next/-/next-16.5.1.tgz",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "zod": "^4.6.7"
+  },
+  "private": true,
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=26"
+  }
+}

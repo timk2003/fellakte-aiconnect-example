@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@source not "../.browsers";
+@source not "../evidence";
+body{background:#f7f6f0;color:#16372d;font-family:system-ui,sans-serif}
+header{border-bottom:1px solid #becbc0;padding-bottom:1rem;font-weight:750;font-size:1.2rem}
+header span,.privacy{font-size:.85rem;font-weight:400;color:#405b51}
+h1{font:normal clamp(3rem,6vw,5rem)/1.01 Georgia,serif;letter-spacing:-.05em;margin-bottom:1.4rem}
+nav{display:grid;margin:2rem 0}nav a{border-top:1px solid #c7d1c8;padding:.8rem 0;text-decoration:underline;text-underline-offset:4px}
+.privacy{margin-top:1rem}.aic-inline{--aic-inline-height:30rem}section{min-width:0}
